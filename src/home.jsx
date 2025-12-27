@@ -3,7 +3,7 @@ import React from 'react'
 const Home = () => {
   return (
     <React.Fragment>
-    <h1>les framework frontend web</h1>
+    <h1>Les framework frontend WEB </h1>
     <ul>
         <li>React Js</li>
         <li>Vue react</li>
@@ -12,5 +12,5 @@ const Home = () => {
     </React.Fragment>
   )
 }
-
+  
 export default Home
